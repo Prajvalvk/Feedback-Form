@@ -1,0 +1,96 @@
+/* Full page centering with nature photo background */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb") no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Dark overlay for better contrast */
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.35);
+  z-index: 0;
+}
+
+/* Form container */
+form {
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  position: relative;
+  z-index: 1; /* above overlay */
+}
+
+/* Large input and textarea */
+input,
+textarea {
+  width: 100%;
+  padding: 18px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 20px;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 8px rgba(106, 17, 203, 0.4);
+}
+
+/* Bigger textarea */
+textarea {
+  resize: none;
+  min-height: 150px;
+}
+
+/* Button styling */
+button {
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  border: none;
+  padding: 14px 24px;
+  font-size: 1.1rem;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Status message */
+p {
+  font-size: 1rem;
+  margin-top: 10px;
+  color: white;
+  position: relative;
+  z-index: 1;
+}
+/* Larger heading for Feedback Form */
+h2 {
+  font-size: 2.5rem; /* Bigger size */
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+  position: relative;
+  z-index: 1;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}

@@ -1,0 +1,103 @@
+/* === Global Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* === Body Styling === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Smooth animated background */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* === Root App Container === */
+#root {
+  width: 100%;
+  max-width: 1200px;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Optional default text styles */
+h1, h2, h3 {
+  color: #222;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+}
+.feedback-container {
+  max-width: 450px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.feedback-container input,
+.feedback-container textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+.feedback-container input:focus,
+.feedback-container textarea:focus {
+  border-color: #6a11cb;
+  box-shadow: 0 0 5px rgba(106, 17, 203, 0.5);
+}   
+.feedback-container textarea {
+  resize: none;
+  height: 100px;
+} 
+.feedback-container button {
+  background: linear-gradient(90deg, #ff758c, #ff7eb3);
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.feedback-container button:hover {
+  background: linear-gradient(90deg, #ff7eb3, #ff758c);
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+.feedback-container {
+  max-width: 450px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+.feedback-container h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
